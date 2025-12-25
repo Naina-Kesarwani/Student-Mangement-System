@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Welcome, <span id="userDisplay"></span></h2>
+    <ul>
+      <li><a href="papers.html">📘 Previous Year Papers</a></li>
+      <li><a href="result.html">📊 View Result</a></li>
+      <li><a href="timetable.html">⏰ Timetable</a></li>
+      <li><a href="notes.html">📝 Important Notes</a></li>
+      <li><a href="quiz.html">❓ Quiz</a></li>
+      <li><a href="about.html">ℹ About Us</a></li>
+      <li><a href="index.html">🚪 Logout</a></li>
+    </ul>
+  </div>
+  <script>
+    document.getElementById("userDisplay").innerText = localStorage.getItem("username");
+  </script>
+</body>
+</html>
